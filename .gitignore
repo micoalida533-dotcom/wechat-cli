@@ -1,0 +1,8 @@
+private/
+.venv/
+__pycache__/
+*.zip
+runtime/
+*.sqlite3
+inbox/
+out/

@@ -1,0 +1,3 @@
+{"account":"demo","chat_id":"main","chat_name":"示例大群","kind":"group","message_id":"m0","time":"2026-12-18T18:00:00+08:00","sender":"主持","type":"text","content":"请在19点前提交。"}
+{"account":"demo","chat_id":"team1","chat_name":"示例小组","kind":"group","message_id":"m1","time":"2026-12-18T18:01:00+08:00","sender":"测试玩家","type":"text","content":"小组内部讨论。"}
+{"account":"demo","chat_id":"main","chat_name":"示例大群","kind":"group","message_id":"m2","time":"2026-12-18T18:02:00+08:00","sender":"测试玩家","type":"text","content":"已提交。"}
